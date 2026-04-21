@@ -2,5 +2,4 @@ Red
 Blue
 Green
 White
-Blackg
-Orange
+Black
